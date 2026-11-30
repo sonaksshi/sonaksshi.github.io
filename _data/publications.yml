@@ -1,0 +1,44 @@
+
+- category: "Reports & Knowledge Products"
+  items:
+
+    - title: "What a Waste 3.0"
+      authors: "World Bank"
+      publisher: "World Bank"
+      year: "2026"
+      description: "Global research on solid waste management, waste generation, composition, policy and financing across 217 countries and economies and 262 cities."
+      url: ""
+
+    - title: "Behaviour Change in Solid Waste Management: A Compendium of Case Studies"
+      authors: "World Bank"
+      publisher: "World Bank"
+      year: ""
+      description: "A compendium exploring behavioural approaches to improving solid waste management and sanitation service delivery."
+      url: ""
+
+    - title: "Banking on Cities"
+      authors: "World Bank"
+      publisher: "World Bank"
+      year: ""
+      description: "Research examining municipal financing needs and investment gaps."
+      url: ""
+
+- category: "Research & Papers"
+  items:
+
+    - title: "Add your research paper"
+      authors: "Your name and co-authors"
+      publisher: "Journal / Institution"
+      year: "2026"
+      description: "Add a short description of the research."
+      url: ""
+
+- category: "Other Publications"
+  items:
+
+    - title: "Add publication or report"
+      authors: "Your name and co-authors"
+      publisher: "Organisation"
+      year: "2026"
+      description: "Add a short description."
+      url: ""
