@@ -3,10 +3,10 @@
 
 <div class="portfolio-intro">
 
-  <h2>About</h2>
+ 
 
   <p>
-    I am a business consultant with over five years of experience across
+    Hi, I am a business consultant with over five years of experience across
     strategy, research and programme delivery in the climate risk and
     resilience domain.
   </p>
@@ -17,7 +17,7 @@
 
 <div class="portfolio-publications">
 
-  <h2>Publications & Reports</h2>
+  <h2>Check out my work here</h2>
 
   <p class="section-description">
     Selected research, publications, reports and knowledge products.
@@ -78,9 +78,8 @@
   <h2>Areas of Work</h2>
 
   <p>
-    Climate Risk & Resilience · Climate Strategy · Circular Economy ·
-    Decarbonisation · Urban Resilience · Behavioural Insights ·
-    Sustainable Development · Impact Measurement
+    Climate Risk & Resilience · Sustainability Strategy · Circular Economy ·
+    Industrial Decarbonisation · Urban Resilience · Impact Measurement · Labour and heat · Social Enterprises
   </p>
 
 </div>
