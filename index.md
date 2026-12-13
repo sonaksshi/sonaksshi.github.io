@@ -6,14 +6,12 @@
  
 
   <p>
-    Hi, I am a business consultant with over five years of experience across
-    strategy, research and programme delivery in the climate risk and
-    resilience domain.
+Hi, I am Sonakshi. I am a business consultant working in climate change advisory. Previously in my career, I was a researcher and strategist in the impact sector, making sense of how climate change is transforming public infrastructure, livelihoods, and institutional design. 
   </p>
   <p>
-This is the “corporate” introduction that I use generally. But I feel the more interesting parts of my work and trajectory - what do I really do? why this? and what next? get flattened out 
+This is the “corporate” introduction that I use generally. But I feel the more interesting parts of my work and trajectory - what do I really do? why this? and what next? - get flattened out, so I am using this platform to go into those details with the hope that others will find value in reading about my experiences and motivations, and as an opportunity to reflect on my own work. 
 </p>
-Hi, I am Sonakshi. I am a business consultant working in climate change advisory. Previously in my career, I was a researcher and strategist in the impact sector, making sense of how climate change is transforming public infrastructure, livelihoods, and institutional design. 
+
 <p>
 At the age of 18, I set out to figure out a career for myself in the business of “saving the world”. I wanted to commit myself to the work and find my space in this landscape by starting work early and getting on-ground experience. Thankfully, Chintan let me in and I got to research and conceptualise their advocacy campaign on plastic waste management. At the same time, I spent my first year of college exploring social entrepreneurship with Enactus. Not much came out of that but I was exposed to a whole different underbelly of the city of Delhi that needed solving - patient and structural problem solving that we had no chance of actually doing.
 </p>
