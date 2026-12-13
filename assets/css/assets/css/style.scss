@@ -1,0 +1,56 @@
+
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Expand the main website layout */
+.wrapper {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Remove fixed left sidebar */
+header {
+  position: static;
+  float: none;
+  width: 100%;
+  margin-bottom: 35px;
+}
+
+/* Expand the main text area */
+section {
+  float: none;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-bottom: 40px;
+}
+
+/* Justify paragraphs */
+section p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Footer */
+footer {
+  position: static;
+  float: none;
+  width: 100%;
+  margin-top: 40px;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 720px) {
+  .wrapper {
+    width: 90%;
+  }
+
+  header, section, footer {
+    position: static;
+    float: none;
+    width: 100%;
+  }
+}
